@@ -1,0 +1,2505 @@
+{
+  "generated_at": "2026-03-12T23:11:52.725134+00:00",
+  "engineers": [
+    {
+      "rank": 1,
+      "login": "rafaeelaudibert",
+      "avatar_url": "https://github.com/rafaeelaudibert.png",
+      "impact_score": 84.9,
+      "delivery": 0.6928,
+      "leverage": 1.0,
+      "efficiency": 0.8746,
+      "quality": 0.9418,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 144,
+        "pr_size": 131353,
+        "prs_reviewed": 344,
+        "review_comments": 425,
+        "avg_cycle_hours": 45.6,
+        "merge_rate": 0.9474,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 2,
+      "login": "webjunkie",
+      "avatar_url": "https://github.com/webjunkie.png",
+      "impact_score": 77.7,
+      "delivery": 1.0,
+      "leverage": 0.3784,
+      "efficiency": 0.8812,
+      "quality": 0.8859,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 139,
+        "pr_size": 189585,
+        "prs_reviewed": 196,
+        "review_comments": 95,
+        "avg_cycle_hours": 43.2,
+        "merge_rate": 0.8968,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 3,
+      "login": "sortafreel",
+      "avatar_url": "https://github.com/sortafreel.png",
+      "impact_score": 56.8,
+      "delivery": 0.0642,
+      "leverage": 0.9831,
+      "efficiency": 0.8769,
+      "quality": 0.893,
+      "consistency": 0.5385,
+      "raw": {
+        "merged_prs": 28,
+        "pr_size": 12179,
+        "prs_reviewed": 102,
+        "review_comments": 654,
+        "avg_cycle_hours": 44.7,
+        "merge_rate": 0.9032,
+        "active_weeks": 8
+      }
+    },
+    {
+      "rank": 4,
+      "login": "andrewm4894",
+      "avatar_url": "https://github.com/andrewm4894.png",
+      "impact_score": 56.0,
+      "delivery": 0.2471,
+      "leverage": 0.6632,
+      "efficiency": 0.9131,
+      "quality": 0.7887,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 220,
+        "pr_size": 46857,
+        "prs_reviewed": 207,
+        "review_comments": 303,
+        "avg_cycle_hours": 31.7,
+        "merge_rate": 0.8088,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 5,
+      "login": "Twixes",
+      "avatar_url": "https://github.com/Twixes.png",
+      "impact_score": 55.2,
+      "delivery": 0.504,
+      "leverage": 0.3979,
+      "efficiency": 0.7744,
+      "quality": 0.7667,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 71,
+        "pr_size": 95551,
+        "prs_reviewed": 73,
+        "review_comments": 233,
+        "avg_cycle_hours": 81.5,
+        "merge_rate": 0.7889,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 6,
+      "login": "haacked",
+      "avatar_url": "https://github.com/haacked.png",
+      "impact_score": 53.3,
+      "delivery": 0.2097,
+      "leverage": 0.6216,
+      "efficiency": 0.8729,
+      "quality": 0.855,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 106,
+        "pr_size": 39763,
+        "prs_reviewed": 151,
+        "review_comments": 327,
+        "avg_cycle_hours": 46.2,
+        "merge_rate": 0.8689,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 7,
+      "login": "pauldambra",
+      "avatar_url": "https://github.com/pauldambra.png",
+      "impact_score": 52.0,
+      "delivery": 0.1765,
+      "leverage": 0.6112,
+      "efficiency": 0.9079,
+      "quality": 0.8324,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 207,
+        "pr_size": 33456,
+        "prs_reviewed": 221,
+        "review_comments": 249,
+        "avg_cycle_hours": 33.6,
+        "merge_rate": 0.8484,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 8,
+      "login": "dmarticus",
+      "avatar_url": "https://github.com/dmarticus.png",
+      "impact_score": 51.6,
+      "delivery": 0.3494,
+      "leverage": 0.4083,
+      "efficiency": 0.8675,
+      "quality": 0.8919,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 83,
+        "pr_size": 66241,
+        "prs_reviewed": 135,
+        "review_comments": 179,
+        "avg_cycle_hours": 48.1,
+        "merge_rate": 0.9022,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 9,
+      "login": "jordanm-posthog",
+      "avatar_url": "https://github.com/jordanm-posthog.png",
+      "impact_score": 51.0,
+      "delivery": 0.5945,
+      "leverage": 0.1313,
+      "efficiency": 0.7083,
+      "quality": 0.847,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 56,
+        "pr_size": 112711,
+        "prs_reviewed": 52,
+        "review_comments": 49,
+        "avg_cycle_hours": 105.2,
+        "merge_rate": 0.8615,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 10,
+      "login": "pl",
+      "avatar_url": "https://github.com/pl.png",
+      "impact_score": 48.5,
+      "delivery": 0.2468,
+      "leverage": 0.4226,
+      "efficiency": 0.8718,
+      "quality": 0.8995,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 60,
+        "pr_size": 46798,
+        "prs_reviewed": 87,
+        "review_comments": 238,
+        "avg_cycle_hours": 46.5,
+        "merge_rate": 0.9091,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 11,
+      "login": "eli-r-ph",
+      "avatar_url": "https://github.com/eli-r-ph.png",
+      "impact_score": 47.1,
+      "delivery": 0.248,
+      "leverage": 0.2939,
+      "efficiency": 0.9276,
+      "quality": 0.9428,
+      "consistency": 1.0,
+      "raw": {
+        "merged_prs": 110,
+        "pr_size": 47023,
+        "prs_reviewed": 129,
+        "review_comments": 97,
+        "avg_cycle_hours": 26.5,
+        "merge_rate": 0.9483,
+        "active_weeks": 14
+      }
+    },
+    {
+      "rank": 12,
+      "login": "jose-sequeira",
+      "avatar_url": "https://github.com/jose-sequeira.png",
+      "impact_score": 46.6,
+      "delivery": 0.2968,
+      "leverage": 0.2523,
+      "efficiency": 0.9008,
+      "quality": 0.9039,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 84,
+        "pr_size": 56268,
+        "prs_reviewed": 102,
+        "review_comments": 92,
+        "avg_cycle_hours": 36.2,
+        "merge_rate": 0.913,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 13,
+      "login": "adboio",
+      "avatar_url": "https://github.com/adboio.png",
+      "impact_score": 44.9,
+      "delivery": 0.1874,
+      "leverage": 0.4122,
+      "efficiency": 0.7968,
+      "quality": 0.8505,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 147,
+        "pr_size": 35529,
+        "prs_reviewed": 130,
+        "review_comments": 187,
+        "avg_cycle_hours": 73.4,
+        "merge_rate": 0.8647,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 14,
+      "login": "skoob13",
+      "avatar_url": "https://github.com/skoob13.png",
+      "impact_score": 44.7,
+      "delivery": 0.2085,
+      "leverage": 0.3251,
+      "efficiency": 0.8835,
+      "quality": 0.8749,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 94,
+        "pr_size": 39530,
+        "prs_reviewed": 109,
+        "review_comments": 141,
+        "avg_cycle_hours": 42.3,
+        "merge_rate": 0.8868,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 15,
+      "login": "joshsny",
+      "avatar_url": "https://github.com/joshsny.png",
+      "impact_score": 44.5,
+      "delivery": 0.132,
+      "leverage": 0.4083,
+      "efficiency": 0.9537,
+      "quality": 0.8421,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 78,
+        "pr_size": 25035,
+        "prs_reviewed": 135,
+        "review_comments": 179,
+        "avg_cycle_hours": 17.2,
+        "merge_rate": 0.8571,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 16,
+      "login": "TueHaulund",
+      "avatar_url": "https://github.com/TueHaulund.png",
+      "impact_score": 44.2,
+      "delivery": 0.2499,
+      "leverage": 0.3069,
+      "efficiency": 0.8655,
+      "quality": 0.8158,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 60,
+        "pr_size": 47379,
+        "prs_reviewed": 102,
+        "review_comments": 134,
+        "avg_cycle_hours": 48.8,
+        "merge_rate": 0.8333,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 17,
+      "login": "Radu-Raicea",
+      "avatar_url": "https://github.com/Radu-Raicea.png",
+      "impact_score": 44.0,
+      "delivery": 0.1065,
+      "leverage": 0.4694,
+      "efficiency": 0.8902,
+      "quality": 0.8872,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 44,
+        "pr_size": 20188,
+        "prs_reviewed": 198,
+        "review_comments": 163,
+        "avg_cycle_hours": 40.0,
+        "merge_rate": 0.898,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 18,
+      "login": "georgemunyoro",
+      "avatar_url": "https://github.com/georgemunyoro.png",
+      "impact_score": 42.9,
+      "delivery": 0.4228,
+      "leverage": 0.1131,
+      "efficiency": 0.7277,
+      "quality": 0.8217,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 26,
+        "pr_size": 80154,
+        "prs_reviewed": 72,
+        "review_comments": 15,
+        "avg_cycle_hours": 98.2,
+        "merge_rate": 0.8387,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 19,
+      "login": "Piccirello",
+      "avatar_url": "https://github.com/Piccirello.png",
+      "impact_score": 42.7,
+      "delivery": 0.0788,
+      "leverage": 0.4109,
+      "efficiency": 0.9477,
+      "quality": 0.9133,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 94,
+        "pr_size": 14948,
+        "prs_reviewed": 159,
+        "review_comments": 157,
+        "avg_cycle_hours": 19.3,
+        "merge_rate": 0.9216,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 20,
+      "login": "havenbarnes",
+      "avatar_url": "https://github.com/havenbarnes.png",
+      "impact_score": 42.5,
+      "delivery": 0.117,
+      "leverage": 0.3706,
+      "efficiency": 0.85,
+      "quality": 0.9386,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 68,
+        "pr_size": 22187,
+        "prs_reviewed": 108,
+        "review_comments": 177,
+        "avg_cycle_hours": 54.4,
+        "merge_rate": 0.9444,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 21,
+      "login": "adamleithp",
+      "avatar_url": "https://github.com/adamleithp.png",
+      "impact_score": 41.6,
+      "delivery": 0.2078,
+      "leverage": 0.1964,
+      "efficiency": 0.926,
+      "quality": 0.8864,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 96,
+        "pr_size": 39408,
+        "prs_reviewed": 131,
+        "review_comments": 20,
+        "avg_cycle_hours": 27.1,
+        "merge_rate": 0.8972,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 22,
+      "login": "oliverb123",
+      "avatar_url": "https://github.com/oliverb123.png",
+      "impact_score": 41.5,
+      "delivery": 0.09,
+      "leverage": 0.3992,
+      "efficiency": 0.9064,
+      "quality": 0.8857,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 52,
+        "pr_size": 17060,
+        "prs_reviewed": 100,
+        "review_comments": 207,
+        "avg_cycle_hours": 34.2,
+        "merge_rate": 0.8966,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 23,
+      "login": "veryayskiy",
+      "avatar_url": "https://github.com/veryayskiy.png",
+      "impact_score": 41.1,
+      "delivery": 0.1428,
+      "leverage": 0.2419,
+      "efficiency": 0.9615,
+      "quality": 0.9442,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 94,
+        "pr_size": 27077,
+        "prs_reviewed": 95,
+        "review_comments": 91,
+        "avg_cycle_hours": 14.4,
+        "merge_rate": 0.9495,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 24,
+      "login": "sakce",
+      "avatar_url": "https://github.com/sakce.png",
+      "impact_score": 40.8,
+      "delivery": 0.1543,
+      "leverage": 0.3381,
+      "efficiency": 0.8305,
+      "quality": 0.7805,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 117,
+        "pr_size": 29248,
+        "prs_reviewed": 137,
+        "review_comments": 123,
+        "avg_cycle_hours": 61.3,
+        "merge_rate": 0.8014,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 25,
+      "login": "meikelmosby",
+      "avatar_url": "https://github.com/meikelmosby.png",
+      "impact_score": 40.7,
+      "delivery": 0.0927,
+      "leverage": 0.3407,
+      "efficiency": 0.8893,
+      "quality": 0.8441,
+      "consistency": 1.0,
+      "raw": {
+        "merged_prs": 67,
+        "pr_size": 17578,
+        "prs_reviewed": 121,
+        "review_comments": 141,
+        "avg_cycle_hours": 40.3,
+        "merge_rate": 0.859,
+        "active_weeks": 14
+      }
+    },
+    {
+      "rank": 26,
+      "login": "mariusandra",
+      "avatar_url": "https://github.com/mariusandra.png",
+      "impact_score": 40.6,
+      "delivery": 0.18,
+      "leverage": 0.2588,
+      "efficiency": 0.9124,
+      "quality": 0.8446,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 55,
+        "pr_size": 34137,
+        "prs_reviewed": 127,
+        "review_comments": 72,
+        "avg_cycle_hours": 32.0,
+        "merge_rate": 0.8594,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 27,
+      "login": "vdekrijger",
+      "avatar_url": "https://github.com/vdekrijger.png",
+      "impact_score": 40.2,
+      "delivery": 0.102,
+      "leverage": 0.3862,
+      "efficiency": 0.7498,
+      "quality": 0.9066,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 65,
+        "pr_size": 19343,
+        "prs_reviewed": 150,
+        "review_comments": 147,
+        "avg_cycle_hours": 90.3,
+        "merge_rate": 0.9155,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 28,
+      "login": "tatoalo",
+      "avatar_url": "https://github.com/tatoalo.png",
+      "impact_score": 39.2,
+      "delivery": 0.1221,
+      "leverage": 0.2406,
+      "efficiency": 0.8901,
+      "quality": 0.8794,
+      "consistency": 1.0,
+      "raw": {
+        "merged_prs": 49,
+        "pr_size": 23153,
+        "prs_reviewed": 112,
+        "review_comments": 73,
+        "avg_cycle_hours": 40.0,
+        "merge_rate": 0.8909,
+        "active_weeks": 14
+      }
+    },
+    {
+      "rank": 29,
+      "login": "tomasfarias",
+      "avatar_url": "https://github.com/tomasfarias.png",
+      "impact_score": 39.1,
+      "delivery": 0.0169,
+      "leverage": 0.3784,
+      "efficiency": 0.9371,
+      "quality": 0.9519,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 44,
+        "pr_size": 3200,
+        "prs_reviewed": 54,
+        "review_comments": 237,
+        "avg_cycle_hours": 23.1,
+        "merge_rate": 0.9565,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 30,
+      "login": "yasen-posthog",
+      "avatar_url": "https://github.com/yasen-posthog.png",
+      "impact_score": 39.1,
+      "delivery": 0.1155,
+      "leverage": 0.2575,
+      "efficiency": 0.8899,
+      "quality": 0.9181,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 75,
+        "pr_size": 21901,
+        "prs_reviewed": 81,
+        "review_comments": 117,
+        "avg_cycle_hours": 40.1,
+        "merge_rate": 0.9259,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 31,
+      "login": "thmsobrmlr",
+      "avatar_url": "https://github.com/thmsobrmlr.png",
+      "impact_score": 38.3,
+      "delivery": 0.1424,
+      "leverage": 0.316,
+      "efficiency": 0.7551,
+      "quality": 0.7568,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 78,
+        "pr_size": 27005,
+        "prs_reviewed": 175,
+        "review_comments": 68,
+        "avg_cycle_hours": 88.4,
+        "merge_rate": 0.78,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 32,
+      "login": "nickbest-ph",
+      "avatar_url": "https://github.com/nickbest-ph.png",
+      "impact_score": 38.0,
+      "delivery": 0.162,
+      "leverage": 0.1573,
+      "efficiency": 0.9193,
+      "quality": 0.8363,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 46,
+        "pr_size": 30716,
+        "prs_reviewed": 89,
+        "review_comments": 32,
+        "avg_cycle_hours": 29.5,
+        "merge_rate": 0.8519,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 33,
+      "login": "andrewjmcgehee",
+      "avatar_url": "https://github.com/andrewjmcgehee.png",
+      "impact_score": 37.9,
+      "delivery": 0.1338,
+      "leverage": 0.2068,
+      "efficiency": 0.8385,
+      "quality": 0.9505,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 64,
+        "pr_size": 25368,
+        "prs_reviewed": 83,
+        "review_comments": 76,
+        "avg_cycle_hours": 58.5,
+        "merge_rate": 0.9552,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 34,
+      "login": "ablaszkiewicz",
+      "avatar_url": "https://github.com/ablaszkiewicz.png",
+      "impact_score": 37.7,
+      "delivery": 0.0652,
+      "leverage": 0.2393,
+      "efficiency": 0.9392,
+      "quality": 0.8805,
+      "consistency": 1.0,
+      "raw": {
+        "merged_prs": 66,
+        "pr_size": 12365,
+        "prs_reviewed": 102,
+        "review_comments": 82,
+        "avg_cycle_hours": 22.4,
+        "merge_rate": 0.8919,
+        "active_weeks": 14
+      }
+    },
+    {
+      "rank": 35,
+      "login": "rossgray",
+      "avatar_url": "https://github.com/rossgray.png",
+      "impact_score": 37.3,
+      "delivery": 0.1009,
+      "leverage": 0.2471,
+      "efficiency": 0.8626,
+      "quality": 0.9474,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 40,
+        "pr_size": 19124,
+        "prs_reviewed": 70,
+        "review_comments": 120,
+        "avg_cycle_hours": 49.8,
+        "merge_rate": 0.9524,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 36,
+      "login": "ReeceJones",
+      "avatar_url": "https://github.com/ReeceJones.png",
+      "impact_score": 36.8,
+      "delivery": 0.1311,
+      "leverage": 0.2822,
+      "efficiency": 0.6373,
+      "quality": 0.9717,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 76,
+        "pr_size": 24850,
+        "prs_reviewed": 77,
+        "review_comments": 140,
+        "avg_cycle_hours": 130.6,
+        "merge_rate": 0.9744,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 37,
+      "login": "frankh",
+      "avatar_url": "https://github.com/frankh.png",
+      "impact_score": 36.7,
+      "delivery": 0.0799,
+      "leverage": 0.212,
+      "efficiency": 0.912,
+      "quality": 0.9591,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 52,
+        "pr_size": 15149,
+        "prs_reviewed": 132,
+        "review_comments": 31,
+        "avg_cycle_hours": 32.1,
+        "merge_rate": 0.963,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 38,
+      "login": "carlos-marchal-ph",
+      "avatar_url": "https://github.com/carlos-marchal-ph.png",
+      "impact_score": 36.6,
+      "delivery": 0.0645,
+      "leverage": 0.2263,
+      "efficiency": 0.9287,
+      "quality": 0.9498,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 42,
+        "pr_size": 12240,
+        "prs_reviewed": 94,
+        "review_comments": 80,
+        "avg_cycle_hours": 26.1,
+        "merge_rate": 0.9545,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 39,
+      "login": "rodrigoi",
+      "avatar_url": "https://github.com/rodrigoi.png",
+      "impact_score": 36.5,
+      "delivery": 0.1134,
+      "leverage": 0.1977,
+      "efficiency": 0.8713,
+      "quality": 0.8772,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 48,
+        "pr_size": 21502,
+        "prs_reviewed": 70,
+        "review_comments": 82,
+        "avg_cycle_hours": 46.7,
+        "merge_rate": 0.8889,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 40,
+      "login": "hpouillot",
+      "avatar_url": "https://github.com/hpouillot.png",
+      "impact_score": 36.5,
+      "delivery": 0.0962,
+      "leverage": 0.1964,
+      "efficiency": 0.8905,
+      "quality": 0.915,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 48,
+        "pr_size": 18245,
+        "prs_reviewed": 66,
+        "review_comments": 85,
+        "avg_cycle_hours": 39.8,
+        "merge_rate": 0.9231,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 41,
+      "login": "jurajmajerik",
+      "avatar_url": "https://github.com/jurajmajerik.png",
+      "impact_score": 36.5,
+      "delivery": 0.0887,
+      "leverage": 0.1404,
+      "efficiency": 0.9391,
+      "quality": 1.0,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 46,
+        "pr_size": 16828,
+        "prs_reviewed": 76,
+        "review_comments": 32,
+        "avg_cycle_hours": 22.4,
+        "merge_rate": 1.0,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 42,
+      "login": "robbie-c",
+      "avatar_url": "https://github.com/robbie-c.png",
+      "impact_score": 36.4,
+      "delivery": 0.1213,
+      "leverage": 0.1795,
+      "efficiency": 0.9027,
+      "quality": 0.8741,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 70,
+        "pr_size": 23007,
+        "prs_reviewed": 58,
+        "review_comments": 80,
+        "avg_cycle_hours": 35.5,
+        "merge_rate": 0.8861,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 43,
+      "login": "MattBro",
+      "avatar_url": "https://github.com/MattBro.png",
+      "impact_score": 36.2,
+      "delivery": 0.0736,
+      "leverage": 0.3134,
+      "efficiency": 0.8123,
+      "quality": 0.8226,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 68,
+        "pr_size": 13955,
+        "prs_reviewed": 73,
+        "review_comments": 168,
+        "avg_cycle_hours": 67.9,
+        "merge_rate": 0.8395,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 44,
+      "login": "VojtechBartos",
+      "avatar_url": "https://github.com/VojtechBartos.png",
+      "impact_score": 36.0,
+      "delivery": 0.303,
+      "leverage": 0.0351,
+      "efficiency": 0.9428,
+      "quality": 0.83,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 11,
+        "pr_size": 57447,
+        "prs_reviewed": 15,
+        "review_comments": 12,
+        "avg_cycle_hours": 21.1,
+        "merge_rate": 0.8462,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 45,
+      "login": "Gilbert09",
+      "avatar_url": "https://github.com/Gilbert09.png",
+      "impact_score": 35.9,
+      "delivery": 0.056,
+      "leverage": 0.3628,
+      "efficiency": 0.7992,
+      "quality": 0.847,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 56,
+        "pr_size": 10613,
+        "prs_reviewed": 140,
+        "review_comments": 139,
+        "avg_cycle_hours": 72.6,
+        "merge_rate": 0.8615,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 46,
+      "login": "jonmcwest",
+      "avatar_url": "https://github.com/jonmcwest.png",
+      "impact_score": 35.7,
+      "delivery": 0.1061,
+      "leverage": 0.1756,
+      "efficiency": 0.9089,
+      "quality": 0.8715,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 114,
+        "pr_size": 20125,
+        "prs_reviewed": 73,
+        "review_comments": 62,
+        "avg_cycle_hours": 33.2,
+        "merge_rate": 0.8837,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 47,
+      "login": "sampennington",
+      "avatar_url": "https://github.com/sampennington.png",
+      "impact_score": 35.5,
+      "delivery": 0.1011,
+      "leverage": 0.2588,
+      "efficiency": 0.8936,
+      "quality": 0.8011,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 82,
+        "pr_size": 19177,
+        "prs_reviewed": 128,
+        "review_comments": 71,
+        "avg_cycle_hours": 38.7,
+        "merge_rate": 0.82,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 48,
+      "login": "arthurdedeus",
+      "avatar_url": "https://github.com/arthurdedeus.png",
+      "impact_score": 35.4,
+      "delivery": 0.0947,
+      "leverage": 0.1769,
+      "efficiency": 0.8484,
+      "quality": 0.9334,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 78,
+        "pr_size": 17950,
+        "prs_reviewed": 57,
+        "review_comments": 79,
+        "avg_cycle_hours": 55.0,
+        "merge_rate": 0.9398,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 49,
+      "login": "gustavohstrassburger",
+      "avatar_url": "https://github.com/gustavohstrassburger.png",
+      "impact_score": 35.0,
+      "delivery": 0.0646,
+      "leverage": 0.2094,
+      "efficiency": 0.8688,
+      "quality": 0.8486,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 63,
+        "pr_size": 12242,
+        "prs_reviewed": 85,
+        "review_comments": 76,
+        "avg_cycle_hours": 47.6,
+        "merge_rate": 0.863,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 50,
+      "login": "lricoy",
+      "avatar_url": "https://github.com/lricoy.png",
+      "impact_score": 34.9,
+      "delivery": 0.0504,
+      "leverage": 0.2822,
+      "efficiency": 0.7777,
+      "quality": 0.8876,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 53,
+        "pr_size": 9568,
+        "prs_reviewed": 152,
+        "review_comments": 65,
+        "avg_cycle_hours": 80.3,
+        "merge_rate": 0.8983,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 51,
+      "login": "lucasheriques",
+      "avatar_url": "https://github.com/lucasheriques.png",
+      "impact_score": 34.5,
+      "delivery": 0.0616,
+      "leverage": 0.2354,
+      "efficiency": 0.7656,
+      "quality": 0.9619,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 28,
+        "pr_size": 11691,
+        "prs_reviewed": 113,
+        "review_comments": 68,
+        "avg_cycle_hours": 84.6,
+        "merge_rate": 0.9655,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 52,
+      "login": "lmenezes",
+      "avatar_url": "https://github.com/lmenezes.png",
+      "impact_score": 34.5,
+      "delivery": 0.094,
+      "leverage": 0.1782,
+      "efficiency": 0.8749,
+      "quality": 0.9591,
+      "consistency": 0.5385,
+      "raw": {
+        "merged_prs": 26,
+        "pr_size": 17818,
+        "prs_reviewed": 66,
+        "review_comments": 71,
+        "avg_cycle_hours": 45.4,
+        "merge_rate": 0.963,
+        "active_weeks": 8
+      }
+    },
+    {
+      "rank": 53,
+      "login": "kappa90",
+      "avatar_url": "https://github.com/kappa90.png",
+      "impact_score": 34.4,
+      "delivery": 0.0981,
+      "leverage": 0.1886,
+      "efficiency": 0.8305,
+      "quality": 0.8895,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 63,
+        "pr_size": 18599,
+        "prs_reviewed": 77,
+        "review_comments": 68,
+        "avg_cycle_hours": 61.3,
+        "merge_rate": 0.9,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 54,
+      "login": "fasyy612",
+      "avatar_url": "https://github.com/fasyy612.png",
+      "impact_score": 34.2,
+      "delivery": 0.0653,
+      "leverage": 0.1769,
+      "efficiency": 0.8821,
+      "quality": 0.8794,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 49,
+        "pr_size": 12377,
+        "prs_reviewed": 69,
+        "review_comments": 67,
+        "avg_cycle_hours": 42.9,
+        "merge_rate": 0.8909,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 55,
+      "login": "estefaniarabadan",
+      "avatar_url": "https://github.com/estefaniarabadan.png",
+      "impact_score": 33.8,
+      "delivery": 0.0419,
+      "leverage": 0.1678,
+      "efficiency": 0.9101,
+      "quality": 0.9171,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 37,
+        "pr_size": 7955,
+        "prs_reviewed": 66,
+        "review_comments": 63,
+        "avg_cycle_hours": 32.8,
+        "merge_rate": 0.925,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 56,
+      "login": "andyzzhao",
+      "avatar_url": "https://github.com/andyzzhao.png",
+      "impact_score": 33.7,
+      "delivery": 0.04,
+      "leverage": 0.1951,
+      "efficiency": 0.888,
+      "quality": 0.8684,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 37,
+        "pr_size": 7588,
+        "prs_reviewed": 78,
+        "review_comments": 72,
+        "avg_cycle_hours": 40.7,
+        "merge_rate": 0.881,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 57,
+      "login": "andehen",
+      "avatar_url": "https://github.com/andehen.png",
+      "impact_score": 33.5,
+      "delivery": 0.0559,
+      "leverage": 0.1625,
+      "efficiency": 0.8688,
+      "quality": 0.915,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 48,
+        "pr_size": 10594,
+        "prs_reviewed": 77,
+        "review_comments": 48,
+        "avg_cycle_hours": 47.6,
+        "merge_rate": 0.9231,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 58,
+      "login": "mp-hog",
+      "avatar_url": "https://github.com/mp-hog.png",
+      "impact_score": 32.9,
+      "delivery": 0.0831,
+      "leverage": 0.091,
+      "efficiency": 0.9043,
+      "quality": 0.9799,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 54,
+        "pr_size": 15755,
+        "prs_reviewed": 43,
+        "review_comments": 27,
+        "avg_cycle_hours": 34.9,
+        "merge_rate": 0.9818,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 59,
+      "login": "jabahamondes",
+      "avatar_url": "https://github.com/jabahamondes.png",
+      "impact_score": 32.9,
+      "delivery": 0.0971,
+      "leverage": 0.1651,
+      "efficiency": 0.7347,
+      "quality": 0.847,
+      "consistency": 0.9231,
+      "raw": {
+        "merged_prs": 56,
+        "pr_size": 18418,
+        "prs_reviewed": 80,
+        "review_comments": 47,
+        "avg_cycle_hours": 95.7,
+        "merge_rate": 0.8615,
+        "active_weeks": 13
+      }
+    },
+    {
+      "rank": 60,
+      "login": "orian",
+      "avatar_url": "https://github.com/orian.png",
+      "impact_score": 32.7,
+      "delivery": 0.0107,
+      "leverage": 0.1769,
+      "efficiency": 0.9619,
+      "quality": 0.8325,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 28,
+        "pr_size": 2041,
+        "prs_reviewed": 70,
+        "review_comments": 66,
+        "avg_cycle_hours": 14.3,
+        "merge_rate": 0.8485,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 61,
+      "login": "gesh",
+      "avatar_url": "https://github.com/gesh.png",
+      "impact_score": 32.1,
+      "delivery": 0.0204,
+      "leverage": 0.1482,
+      "efficiency": 0.9156,
+      "quality": 0.9655,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 31,
+        "pr_size": 3875,
+        "prs_reviewed": 84,
+        "review_comments": 30,
+        "avg_cycle_hours": 30.9,
+        "merge_rate": 0.9688,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 62,
+      "login": "richardsolomou",
+      "avatar_url": "https://github.com/richardsolomou.png",
+      "impact_score": 31.4,
+      "delivery": 0.1378,
+      "leverage": 0.0728,
+      "efficiency": 0.8597,
+      "quality": 0.8493,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 38,
+        "pr_size": 26120,
+        "prs_reviewed": 45,
+        "review_comments": 11,
+        "avg_cycle_hours": 50.9,
+        "merge_rate": 0.8636,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 63,
+      "login": "benjackwhite",
+      "avatar_url": "https://github.com/benjackwhite.png",
+      "impact_score": 31.3,
+      "delivery": 0.1282,
+      "leverage": 0.1014,
+      "efficiency": 0.7853,
+      "quality": 0.8242,
+      "consistency": 0.6154,
+      "raw": {
+        "merged_prs": 37,
+        "pr_size": 24309,
+        "prs_reviewed": 46,
+        "review_comments": 32,
+        "avg_cycle_hours": 77.6,
+        "merge_rate": 0.8409,
+        "active_weeks": 9
+      }
+    },
+    {
+      "rank": 64,
+      "login": "mendral-app",
+      "avatar_url": "https://github.com/mendral-app.png",
+      "impact_score": 30.6,
+      "delivery": 0.0453,
+      "leverage": 0.1235,
+      "efficiency": 0.9711,
+      "quality": 0.7018,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 157,
+        "pr_size": 8598,
+        "prs_reviewed": 36,
+        "review_comments": 59,
+        "avg_cycle_hours": 10.9,
+        "merge_rate": 0.7302,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 65,
+      "login": "a-lider",
+      "avatar_url": "https://github.com/a-lider.png",
+      "impact_score": 30.2,
+      "delivery": 0.0566,
+      "leverage": 0.2263,
+      "efficiency": 0.7736,
+      "quality": 0.6842,
+      "consistency": 0.5385,
+      "raw": {
+        "merged_prs": 35,
+        "pr_size": 10728,
+        "prs_reviewed": 89,
+        "review_comments": 85,
+        "avg_cycle_hours": 81.8,
+        "merge_rate": 0.7143,
+        "active_weeks": 8
+      }
+    },
+    {
+      "rank": 66,
+      "login": "MarconLP",
+      "avatar_url": "https://github.com/MarconLP.png",
+      "impact_score": 29.7,
+      "delivery": 0.0781,
+      "leverage": 0.117,
+      "efficiency": 0.8693,
+      "quality": 0.7713,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 23,
+        "pr_size": 14805,
+        "prs_reviewed": 49,
+        "review_comments": 41,
+        "avg_cycle_hours": 47.4,
+        "merge_rate": 0.7931,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 67,
+      "login": "sarahxsanders",
+      "avatar_url": "https://github.com/sarahxsanders.png",
+      "impact_score": 29.7,
+      "delivery": 0.0651,
+      "leverage": 0.0416,
+      "efficiency": 0.9024,
+      "quality": 1.0,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 13,
+        "pr_size": 12347,
+        "prs_reviewed": 12,
+        "review_comments": 20,
+        "avg_cycle_hours": 35.6,
+        "merge_rate": 1.0,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 68,
+      "login": "odin-posthog",
+      "avatar_url": "https://github.com/odin-posthog.png",
+      "impact_score": 29.7,
+      "delivery": 0.0578,
+      "leverage": 0.1235,
+      "efficiency": 0.9228,
+      "quality": 0.7504,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 24,
+        "pr_size": 10971,
+        "prs_reviewed": 39,
+        "review_comments": 56,
+        "avg_cycle_hours": 28.2,
+        "merge_rate": 0.7742,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 69,
+      "login": "scheduled-actions-posthog",
+      "avatar_url": "https://github.com/scheduled-actions-posthog.png",
+      "impact_score": 29.1,
+      "delivery": 0.0378,
+      "leverage": 0.0,
+      "efficiency": 0.9734,
+      "quality": 0.9533,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 68,
+        "pr_size": 7161,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 10.1,
+        "merge_rate": 0.9577,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 70,
+      "login": "fuziontech",
+      "avatar_url": "https://github.com/fuziontech.png",
+      "impact_score": 28.8,
+      "delivery": 0.0358,
+      "leverage": 0.039,
+      "efficiency": 0.993,
+      "quality": 0.8995,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 40,
+        "pr_size": 6786,
+        "prs_reviewed": 16,
+        "review_comments": 14,
+        "avg_cycle_hours": 3.1,
+        "merge_rate": 0.9091,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 71,
+      "login": "Daesgar",
+      "avatar_url": "https://github.com/Daesgar.png",
+      "impact_score": 28.6,
+      "delivery": 0.0086,
+      "leverage": 0.0611,
+      "efficiency": 0.9605,
+      "quality": 0.8895,
+      "consistency": 0.6154,
+      "raw": {
+        "merged_prs": 18,
+        "pr_size": 1640,
+        "prs_reviewed": 23,
+        "review_comments": 24,
+        "avg_cycle_hours": 14.8,
+        "merge_rate": 0.9,
+        "active_weeks": 9
+      }
+    },
+    {
+      "rank": 72,
+      "login": "fercgomes",
+      "avatar_url": "https://github.com/fercgomes.png",
+      "impact_score": 28.6,
+      "delivery": 0.088,
+      "leverage": 0.1547,
+      "efficiency": 0.8023,
+      "quality": 0.6053,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 36,
+        "pr_size": 16684,
+        "prs_reviewed": 65,
+        "review_comments": 54,
+        "avg_cycle_hours": 71.5,
+        "merge_rate": 0.6429,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 73,
+      "login": "pawel-cebula",
+      "avatar_url": "https://github.com/pawel-cebula.png",
+      "impact_score": 28.5,
+      "delivery": 0.0137,
+      "leverage": 0.1053,
+      "efficiency": 0.781,
+      "quality": 1.0,
+      "consistency": 0.6154,
+      "raw": {
+        "merged_prs": 22,
+        "pr_size": 2599,
+        "prs_reviewed": 28,
+        "review_comments": 53,
+        "avg_cycle_hours": 79.1,
+        "merge_rate": 1.0,
+        "active_weeks": 9
+      }
+    },
+    {
+      "rank": 74,
+      "login": "cvolzer3",
+      "avatar_url": "https://github.com/cvolzer3.png",
+      "impact_score": 27.9,
+      "delivery": 0.0585,
+      "leverage": 0.0507,
+      "efficiency": 0.8083,
+      "quality": 1.0,
+      "consistency": 0.3846,
+      "raw": {
+        "merged_prs": 20,
+        "pr_size": 11089,
+        "prs_reviewed": 11,
+        "review_comments": 28,
+        "avg_cycle_hours": 69.3,
+        "merge_rate": 1.0,
+        "active_weeks": 6
+      }
+    },
+    {
+      "rank": 75,
+      "login": "z0br0wn",
+      "avatar_url": "https://github.com/z0br0wn.png",
+      "impact_score": 27.8,
+      "delivery": 0.0389,
+      "leverage": 0.0884,
+      "efficiency": 0.8551,
+      "quality": 0.9263,
+      "consistency": 0.3077,
+      "raw": {
+        "merged_prs": 14,
+        "pr_size": 7379,
+        "prs_reviewed": 33,
+        "review_comments": 35,
+        "avg_cycle_hours": 52.5,
+        "merge_rate": 0.9333,
+        "active_weeks": 5
+      }
+    },
+    {
+      "rank": 76,
+      "login": "anirudhpillai",
+      "avatar_url": "https://github.com/anirudhpillai.png",
+      "impact_score": 27.7,
+      "delivery": 0.0389,
+      "leverage": 0.0858,
+      "efficiency": 0.7889,
+      "quality": 0.8684,
+      "consistency": 0.6154,
+      "raw": {
+        "merged_prs": 37,
+        "pr_size": 7370,
+        "prs_reviewed": 46,
+        "review_comments": 20,
+        "avg_cycle_hours": 76.3,
+        "merge_rate": 0.881,
+        "active_weeks": 9
+      }
+    },
+    {
+      "rank": 77,
+      "login": "matheus-vb",
+      "avatar_url": "https://github.com/matheus-vb.png",
+      "impact_score": 27.6,
+      "delivery": 0.0432,
+      "leverage": 0.0728,
+      "efficiency": 0.8636,
+      "quality": 0.8078,
+      "consistency": 0.5385,
+      "raw": {
+        "merged_prs": 19,
+        "pr_size": 8187,
+        "prs_reviewed": 33,
+        "review_comments": 23,
+        "avg_cycle_hours": 49.5,
+        "merge_rate": 0.8261,
+        "active_weeks": 8
+      }
+    },
+    {
+      "rank": 78,
+      "login": "jonathanlab",
+      "avatar_url": "https://github.com/jonathanlab.png",
+      "impact_score": 27.2,
+      "delivery": 0.0029,
+      "leverage": 0.0585,
+      "efficiency": 0.9161,
+      "quality": 1.0,
+      "consistency": 0.3077,
+      "raw": {
+        "merged_prs": 8,
+        "pr_size": 562,
+        "prs_reviewed": 38,
+        "review_comments": 7,
+        "avg_cycle_hours": 30.7,
+        "merge_rate": 1.0,
+        "active_weeks": 5
+      }
+    },
+    {
+      "rank": 79,
+      "login": "k11kirky",
+      "avatar_url": "https://github.com/k11kirky.png",
+      "impact_score": 27.0,
+      "delivery": 0.0153,
+      "leverage": 0.026,
+      "efficiency": 0.8855,
+      "quality": 1.0,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 10,
+        "pr_size": 2908,
+        "prs_reviewed": 14,
+        "review_comments": 6,
+        "avg_cycle_hours": 41.6,
+        "merge_rate": 1.0,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 80,
+      "login": "patricio-posthog",
+      "avatar_url": "https://github.com/patricio-posthog.png",
+      "impact_score": 26.8,
+      "delivery": 0.0153,
+      "leverage": 0.1118,
+      "efficiency": 0.8068,
+      "quality": 0.8772,
+      "consistency": 0.3846,
+      "raw": {
+        "merged_prs": 16,
+        "pr_size": 2913,
+        "prs_reviewed": 49,
+        "review_comments": 37,
+        "avg_cycle_hours": 69.9,
+        "merge_rate": 0.8889,
+        "active_weeks": 6
+      }
+    },
+    {
+      "rank": 81,
+      "login": "luke-belton",
+      "avatar_url": "https://github.com/luke-belton.png",
+      "impact_score": 26.5,
+      "delivery": 0.0322,
+      "leverage": 0.0507,
+      "efficiency": 0.7932,
+      "quality": 0.83,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 44,
+        "pr_size": 6111,
+        "prs_reviewed": 18,
+        "review_comments": 21,
+        "avg_cycle_hours": 74.7,
+        "merge_rate": 0.8462,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 82,
+      "login": "marandaneto",
+      "avatar_url": "https://github.com/marandaneto.png",
+      "impact_score": 26.3,
+      "delivery": 0.0008,
+      "leverage": 0.0468,
+      "efficiency": 0.9111,
+      "quality": 1.0,
+      "consistency": 0.2308,
+      "raw": {
+        "merged_prs": 5,
+        "pr_size": 164,
+        "prs_reviewed": 18,
+        "review_comments": 18,
+        "avg_cycle_hours": 32.5,
+        "merge_rate": 1.0,
+        "active_weeks": 4
+      }
+    },
+    {
+      "rank": 83,
+      "login": "ksvat",
+      "avatar_url": "https://github.com/ksvat.png",
+      "impact_score": 26.1,
+      "delivery": 0.0209,
+      "leverage": 0.0845,
+      "efficiency": 0.7586,
+      "quality": 0.7895,
+      "consistency": 0.6923,
+      "raw": {
+        "merged_prs": 34,
+        "pr_size": 3964,
+        "prs_reviewed": 41,
+        "review_comments": 24,
+        "avg_cycle_hours": 87.2,
+        "merge_rate": 0.8095,
+        "active_weeks": 10
+      }
+    },
+    {
+      "rank": 84,
+      "login": "clr182",
+      "avatar_url": "https://github.com/clr182.png",
+      "impact_score": 26.0,
+      "delivery": 0.0932,
+      "leverage": 0.0208,
+      "efficiency": 0.844,
+      "quality": 0.5906,
+      "consistency": 0.6154,
+      "raw": {
+        "merged_prs": 17,
+        "pr_size": 17669,
+        "prs_reviewed": 11,
+        "review_comments": 5,
+        "avg_cycle_hours": 56.5,
+        "merge_rate": 0.6296,
+        "active_weeks": 9
+      }
+    },
+    {
+      "rank": 85,
+      "login": "dustinbyrne",
+      "avatar_url": "https://github.com/dustinbyrne.png",
+      "impact_score": 25.9,
+      "delivery": 0.0123,
+      "leverage": 0.0793,
+      "efficiency": 0.9161,
+      "quality": 0.7399,
+      "consistency": 0.3846,
+      "raw": {
+        "merged_prs": 13,
+        "pr_size": 2328,
+        "prs_reviewed": 46,
+        "review_comments": 15,
+        "avg_cycle_hours": 30.7,
+        "merge_rate": 0.7647,
+        "active_weeks": 6
+      }
+    },
+    {
+      "rank": 86,
+      "login": "abhischekt",
+      "avatar_url": "https://github.com/abhischekt.png",
+      "impact_score": 25.8,
+      "delivery": 0.0349,
+      "leverage": 0.091,
+      "efficiency": 0.9066,
+      "quality": 0.6156,
+      "consistency": 0.3846,
+      "raw": {
+        "merged_prs": 15,
+        "pr_size": 6626,
+        "prs_reviewed": 27,
+        "review_comments": 43,
+        "avg_cycle_hours": 34.1,
+        "merge_rate": 0.6522,
+        "active_weeks": 6
+      }
+    },
+    {
+      "rank": 87,
+      "login": "ordehi",
+      "avatar_url": "https://github.com/ordehi.png",
+      "impact_score": 25.7,
+      "delivery": 0.0258,
+      "leverage": 0.0156,
+      "efficiency": 0.7934,
+      "quality": 0.8421,
+      "consistency": 0.7692,
+      "raw": {
+        "merged_prs": 36,
+        "pr_size": 4893,
+        "prs_reviewed": 6,
+        "review_comments": 6,
+        "avg_cycle_hours": 74.6,
+        "merge_rate": 0.8571,
+        "active_weeks": 11
+      }
+    },
+    {
+      "rank": 88,
+      "login": "nicowaltz",
+      "avatar_url": "https://github.com/nicowaltz.png",
+      "impact_score": 25.6,
+      "delivery": 0.0264,
+      "leverage": 0.0013,
+      "efficiency": 0.9678,
+      "quality": 1.0,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 5016,
+        "prs_reviewed": 1,
+        "review_comments": 0,
+        "avg_cycle_hours": 12.1,
+        "merge_rate": 1.0,
+        "active_weeks": 1
+      }
+    },
+    {
+      "rank": 89,
+      "login": "MattPua",
+      "avatar_url": "https://github.com/MattPua.png",
+      "impact_score": 25.6,
+      "delivery": 0.0152,
+      "leverage": 0.0403,
+      "efficiency": 0.9621,
+      "quality": 0.8922,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 37,
+        "pr_size": 2892,
+        "prs_reviewed": 18,
+        "review_comments": 13,
+        "avg_cycle_hours": 14.2,
+        "merge_rate": 0.9024,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 90,
+      "login": "edwinyjlim",
+      "avatar_url": "https://github.com/edwinyjlim.png",
+      "impact_score": 25.4,
+      "delivery": 0.0413,
+      "leverage": 0.0208,
+      "efficiency": 0.9328,
+      "quality": 0.799,
+      "consistency": 0.2308,
+      "raw": {
+        "merged_prs": 9,
+        "pr_size": 7829,
+        "prs_reviewed": 12,
+        "review_comments": 4,
+        "avg_cycle_hours": 24.7,
+        "merge_rate": 0.8182,
+        "active_weeks": 4
+      }
+    },
+    {
+      "rank": 91,
+      "login": "bciaraldi",
+      "avatar_url": "https://github.com/bciaraldi.png",
+      "impact_score": 25.4,
+      "delivery": 0.0033,
+      "leverage": 0.0299,
+      "efficiency": 0.9117,
+      "quality": 0.8421,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 12,
+        "pr_size": 630,
+        "prs_reviewed": 18,
+        "review_comments": 5,
+        "avg_cycle_hours": 32.3,
+        "merge_rate": 0.8571,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 92,
+      "login": "gantoine",
+      "avatar_url": "https://github.com/gantoine.png",
+      "impact_score": 25.3,
+      "delivery": 0.0481,
+      "leverage": 0.1014,
+      "efficiency": 0.8973,
+      "quality": 0.6099,
+      "consistency": 0.1538,
+      "raw": {
+        "merged_prs": 11,
+        "pr_size": 9124,
+        "prs_reviewed": 52,
+        "review_comments": 26,
+        "avg_cycle_hours": 37.4,
+        "merge_rate": 0.6471,
+        "active_weeks": 3
+      }
+    },
+    {
+      "rank": 93,
+      "login": "gewenyu99",
+      "avatar_url": "https://github.com/gewenyu99.png",
+      "impact_score": 25.3,
+      "delivery": 0.0705,
+      "leverage": 0.0884,
+      "efficiency": 0.6932,
+      "quality": 0.7544,
+      "consistency": 0.3846,
+      "raw": {
+        "merged_prs": 7,
+        "pr_size": 13366,
+        "prs_reviewed": 12,
+        "review_comments": 56,
+        "avg_cycle_hours": 110.6,
+        "merge_rate": 0.7778,
+        "active_weeks": 6
+      }
+    },
+    {
+      "rank": 94,
+      "login": "EDsCODE",
+      "avatar_url": "https://github.com/EDsCODE.png",
+      "impact_score": 25.1,
+      "delivery": 0.0094,
+      "leverage": 0.0507,
+      "efficiency": 0.9063,
+      "quality": 0.8421,
+      "consistency": 0.2308,
+      "raw": {
+        "merged_prs": 12,
+        "pr_size": 1794,
+        "prs_reviewed": 33,
+        "review_comments": 6,
+        "avg_cycle_hours": 34.2,
+        "merge_rate": 0.8571,
+        "active_weeks": 4
+      }
+    },
+    {
+      "rank": 95,
+      "login": "tests-posthog",
+      "avatar_url": "https://github.com/tests-posthog.png",
+      "impact_score": 25.1,
+      "delivery": 0.0182,
+      "leverage": 0.0,
+      "efficiency": 0.9348,
+      "quality": 0.8421,
+      "consistency": 0.3846,
+      "raw": {
+        "merged_prs": 6,
+        "pr_size": 3455,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 23.9,
+        "merge_rate": 0.8571,
+        "active_weeks": 6
+      }
+    },
+    {
+      "rank": 96,
+      "login": "posthog-js-upgrader",
+      "avatar_url": "https://github.com/posthog-js-upgrader.png",
+      "impact_score": 24.9,
+      "delivery": 0.0333,
+      "leverage": 0.0,
+      "efficiency": 0.9886,
+      "quality": 0.4539,
+      "consistency": 0.8462,
+      "raw": {
+        "merged_prs": 43,
+        "pr_size": 6321,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 4.7,
+        "merge_rate": 0.5059,
+        "active_weeks": 12
+      }
+    },
+    {
+      "rank": 97,
+      "login": "dmarchuk",
+      "avatar_url": "https://github.com/dmarchuk.png",
+      "impact_score": 24.7,
+      "delivery": 0.0027,
+      "leverage": 0.0039,
+      "efficiency": 0.9664,
+      "quality": 1.0,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 517,
+        "prs_reviewed": 3,
+        "review_comments": 0,
+        "avg_cycle_hours": 12.6,
+        "merge_rate": 1.0,
+        "active_weeks": 1
+      }
+    },
+    {
+      "rank": 98,
+      "login": "slshults",
+      "avatar_url": "https://github.com/slshults.png",
+      "impact_score": 24.4,
+      "delivery": 0.0016,
+      "leverage": 0.0221,
+      "efficiency": 0.8376,
+      "quality": 1.0,
+      "consistency": 0.2308,
+      "raw": {
+        "merged_prs": 5,
+        "pr_size": 311,
+        "prs_reviewed": 12,
+        "review_comments": 5,
+        "avg_cycle_hours": 58.8,
+        "merge_rate": 1.0,
+        "active_weeks": 4
+      }
+    },
+    {
+      "rank": 99,
+      "login": "abheek9",
+      "avatar_url": "https://github.com/abheek9.png",
+      "impact_score": 24.2,
+      "delivery": 0.0013,
+      "leverage": 0.0065,
+      "efficiency": 0.9048,
+      "quality": 1.0,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 258,
+        "prs_reviewed": 5,
+        "review_comments": 0,
+        "avg_cycle_hours": 34.7,
+        "merge_rate": 1.0,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 100,
+      "login": "timgl",
+      "avatar_url": "https://github.com/timgl.png",
+      "impact_score": 24.1,
+      "delivery": 0.0076,
+      "leverage": 0.0598,
+      "efficiency": 0.9243,
+      "quality": 0.6599,
+      "consistency": 0.3077,
+      "raw": {
+        "merged_prs": 9,
+        "pr_size": 1441,
+        "prs_reviewed": 40,
+        "review_comments": 6,
+        "avg_cycle_hours": 27.7,
+        "merge_rate": 0.6923,
+        "active_weeks": 5
+      }
+    },
+    {
+      "rank": 101,
+      "login": "xljones",
+      "avatar_url": "https://github.com/xljones.png",
+      "impact_score": 24.1,
+      "delivery": 0.0,
+      "leverage": 0.0,
+      "efficiency": 0.9414,
+      "quality": 1.0,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 4,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 21.6,
+        "merge_rate": 1.0,
+        "active_weeks": 1
+      }
+    },
+    {
+      "rank": 102,
+      "login": "daibhin",
+      "avatar_url": "https://github.com/daibhin.png",
+      "impact_score": 24.1,
+      "delivery": 0.012,
+      "leverage": 0.0117,
+      "efficiency": 0.8862,
+      "quality": 1.0,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 4,
+        "pr_size": 2288,
+        "prs_reviewed": 6,
+        "review_comments": 3,
+        "avg_cycle_hours": 41.4,
+        "merge_rate": 1.0,
+        "active_weeks": 1
+      }
+    },
+    {
+      "rank": 103,
+      "login": "charlescook-ph",
+      "avatar_url": "https://github.com/charlescook-ph.png",
+      "impact_score": 24.0,
+      "delivery": 0.0,
+      "leverage": 0.0,
+      "efficiency": 0.9357,
+      "quality": 1.0,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 11,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 23.7,
+        "merge_rate": 1.0,
+        "active_weeks": 1
+      }
+    },
+    {
+      "rank": 104,
+      "login": "daniloc",
+      "avatar_url": "https://github.com/daniloc.png",
+      "impact_score": 23.3,
+      "delivery": 0.0034,
+      "leverage": 0.0078,
+      "efficiency": 0.9595,
+      "quality": 0.7789,
+      "consistency": 0.1538,
+      "raw": {
+        "merged_prs": 4,
+        "pr_size": 654,
+        "prs_reviewed": 6,
+        "review_comments": 0,
+        "avg_cycle_hours": 15.1,
+        "merge_rate": 0.8,
+        "active_weeks": 3
+      }
+    },
+    {
+      "rank": 105,
+      "login": "danielxnj",
+      "avatar_url": "https://github.com/danielxnj.png",
+      "impact_score": 23.2,
+      "delivery": 0.0142,
+      "leverage": 0.0156,
+      "efficiency": 0.9183,
+      "quality": 0.7237,
+      "consistency": 0.2308,
+      "raw": {
+        "merged_prs": 12,
+        "pr_size": 2687,
+        "prs_reviewed": 7,
+        "review_comments": 5,
+        "avg_cycle_hours": 29.9,
+        "merge_rate": 0.75,
+        "active_weeks": 4
+      }
+    },
+    {
+      "rank": 106,
+      "login": "bill-ph",
+      "avatar_url": "https://github.com/bill-ph.png",
+      "impact_score": 23.0,
+      "delivery": 0.006,
+      "leverage": 0.0247,
+      "efficiency": 0.7996,
+      "quality": 1.0,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 1138,
+        "prs_reviewed": 7,
+        "review_comments": 12,
+        "avg_cycle_hours": 72.4,
+        "merge_rate": 1.0,
+        "active_weeks": 1
+      }
+    },
+    {
+      "rank": 107,
+      "login": "aspicer",
+      "avatar_url": "https://github.com/aspicer.png",
+      "impact_score": 23.0,
+      "delivery": 0.0281,
+      "leverage": 0.0416,
+      "efficiency": 0.7631,
+      "quality": 0.6842,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 15,
+        "pr_size": 5325,
+        "prs_reviewed": 17,
+        "review_comments": 15,
+        "avg_cycle_hours": 85.5,
+        "merge_rate": 0.7143,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 108,
+      "login": "danielcarletti",
+      "avatar_url": "https://github.com/danielcarletti.png",
+      "impact_score": 22.9,
+      "delivery": 0.0123,
+      "leverage": 0.0598,
+      "efficiency": 0.7811,
+      "quality": 0.8158,
+      "consistency": 0.1538,
+      "raw": {
+        "merged_prs": 5,
+        "pr_size": 2328,
+        "prs_reviewed": 7,
+        "review_comments": 39,
+        "avg_cycle_hours": 79.1,
+        "merge_rate": 0.8333,
+        "active_weeks": 3
+      }
+    },
+    {
+      "rank": 109,
+      "login": "lshaowei18",
+      "avatar_url": "https://github.com/lshaowei18.png",
+      "impact_score": 22.7,
+      "delivery": 0.0002,
+      "leverage": 0.0026,
+      "efficiency": 0.8149,
+      "quality": 1.0,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 3,
+        "pr_size": 49,
+        "prs_reviewed": 1,
+        "review_comments": 1,
+        "avg_cycle_hours": 67.0,
+        "merge_rate": 1.0,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 110,
+      "login": "charlesvien",
+      "avatar_url": "https://github.com/charlesvien.png",
+      "impact_score": 22.6,
+      "delivery": 0.002,
+      "leverage": 0.0143,
+      "efficiency": 0.8866,
+      "quality": 0.7237,
+      "consistency": 0.3077,
+      "raw": {
+        "merged_prs": 6,
+        "pr_size": 389,
+        "prs_reviewed": 10,
+        "review_comments": 1,
+        "avg_cycle_hours": 41.3,
+        "merge_rate": 0.75,
+        "active_weeks": 5
+      }
+    },
+    {
+      "rank": 111,
+      "login": "langesven",
+      "avatar_url": "https://github.com/langesven.png",
+      "impact_score": 22.6,
+      "delivery": 0.0,
+      "leverage": 0.0286,
+      "efficiency": 1.0,
+      "quality": 0.6316,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 8,
+        "prs_reviewed": 18,
+        "review_comments": 4,
+        "avg_cycle_hours": 0.6,
+        "merge_rate": 0.6667,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 112,
+      "login": "christiaan-ph",
+      "avatar_url": "https://github.com/christiaan-ph.png",
+      "impact_score": 22.5,
+      "delivery": 0.003,
+      "leverage": 0.0195,
+      "efficiency": 0.8579,
+      "quality": 0.5808,
+      "consistency": 0.6154,
+      "raw": {
+        "merged_prs": 18,
+        "pr_size": 567,
+        "prs_reviewed": 5,
+        "review_comments": 10,
+        "avg_cycle_hours": 51.6,
+        "merge_rate": 0.6207,
+        "active_weeks": 9
+      }
+    },
+    {
+      "rank": 113,
+      "login": "ioannisj",
+      "avatar_url": "https://github.com/ioannisj.png",
+      "impact_score": 21.6,
+      "delivery": 0.0085,
+      "leverage": 0.0104,
+      "efficiency": 0.7074,
+      "quality": 1.0,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 1619,
+        "prs_reviewed": 7,
+        "review_comments": 1,
+        "avg_cycle_hours": 105.5,
+        "merge_rate": 1.0,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 114,
+      "login": "inkeep",
+      "avatar_url": "https://github.com/inkeep.png",
+      "impact_score": 21.1,
+      "delivery": 0.001,
+      "leverage": 0.0,
+      "efficiency": 0.9112,
+      "quality": 0.6986,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 8,
+        "pr_size": 200,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 32.4,
+        "merge_rate": 0.7273,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 115,
+      "login": "raquelmsmith",
+      "avatar_url": "https://github.com/raquelmsmith.png",
+      "impact_score": 21.0,
+      "delivery": 0.0291,
+      "leverage": 0.0299,
+      "efficiency": 0.7263,
+      "quality": 0.6842,
+      "consistency": 0.2308,
+      "raw": {
+        "merged_prs": 10,
+        "pr_size": 5516,
+        "prs_reviewed": 9,
+        "review_comments": 14,
+        "avg_cycle_hours": 98.7,
+        "merge_rate": 0.7143,
+        "active_weeks": 4
+      }
+    },
+    {
+      "rank": 116,
+      "login": "clickhouse-sync-posthog",
+      "avatar_url": "https://github.com/clickhouse-sync-posthog.png",
+      "impact_score": 20.9,
+      "delivery": 0.0002,
+      "leverage": 0.0,
+      "efficiency": 0.7994,
+      "quality": 0.8158,
+      "consistency": 0.1538,
+      "raw": {
+        "merged_prs": 5,
+        "pr_size": 34,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 72.5,
+        "merge_rate": 0.8333,
+        "active_weeks": 3
+      }
+    },
+    {
+      "rank": 117,
+      "login": "rnegron",
+      "avatar_url": "https://github.com/rnegron.png",
+      "impact_score": 19.5,
+      "delivery": 0.0009,
+      "leverage": 0.0052,
+      "efficiency": 0.7985,
+      "quality": 0.6986,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 8,
+        "pr_size": 167,
+        "prs_reviewed": 3,
+        "review_comments": 1,
+        "avg_cycle_hours": 72.8,
+        "merge_rate": 0.7273,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 118,
+      "login": "MichaelKutsch-ph",
+      "avatar_url": "https://github.com/MichaelKutsch-ph.png",
+      "impact_score": 18.8,
+      "delivery": 0.0037,
+      "leverage": 0.0117,
+      "efficiency": 0.5279,
+      "quality": 1.0,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 5,
+        "pr_size": 699,
+        "prs_reviewed": 9,
+        "review_comments": 0,
+        "avg_cycle_hours": 169.9,
+        "merge_rate": 1.0,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 119,
+      "login": "posthog",
+      "avatar_url": "https://github.com/posthog.png",
+      "impact_score": 16.9,
+      "delivery": 0.0106,
+      "leverage": 0.0,
+      "efficiency": 0.9239,
+      "quality": 0.2198,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 5,
+        "pr_size": 2007,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 27.9,
+        "merge_rate": 0.2941,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 120,
+      "login": "darkopia",
+      "avatar_url": "https://github.com/darkopia.png",
+      "impact_score": 16.6,
+      "delivery": 0.0041,
+      "leverage": 0.0156,
+      "efficiency": 0.6711,
+      "quality": 0.3623,
+      "consistency": 0.4615,
+      "raw": {
+        "merged_prs": 11,
+        "pr_size": 781,
+        "prs_reviewed": 9,
+        "review_comments": 3,
+        "avg_cycle_hours": 118.5,
+        "merge_rate": 0.4231,
+        "active_weeks": 7
+      }
+    },
+    {
+      "rank": 121,
+      "login": "copilot-swe-agent",
+      "avatar_url": "https://github.com/copilot-swe-agent.png",
+      "impact_score": 13.4,
+      "delivery": 0.0004,
+      "leverage": 0.0,
+      "efficiency": 0.6404,
+      "quality": 0.3368,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 75,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 129.5,
+        "merge_rate": 0.4,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 122,
+      "login": "harihran-del",
+      "avatar_url": "https://github.com/harihran-del.png",
+      "impact_score": 13.0,
+      "delivery": 0.0001,
+      "leverage": 0.0,
+      "efficiency": 0.8375,
+      "quality": 0.0,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 31,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 58.9,
+        "merge_rate": 0.0952,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 123,
+      "login": "buildwithmalik",
+      "avatar_url": "https://github.com/buildwithmalik.png",
+      "impact_score": 12.1,
+      "delivery": 0.0183,
+      "leverage": 0.0312,
+      "efficiency": 0.0,
+      "quality": 1.0,
+      "consistency": 0.0769,
+      "raw": {
+        "merged_prs": 3,
+        "pr_size": 3465,
+        "prs_reviewed": 2,
+        "review_comments": 22,
+        "avg_cycle_hours": 359.2,
+        "merge_rate": 1.0,
+        "active_weeks": 2
+      }
+    },
+    {
+      "rank": 124,
+      "login": "jeremylongshore",
+      "avatar_url": "https://github.com/jeremylongshore.png",
+      "impact_score": 11.9,
+      "delivery": 0.0001,
+      "leverage": 0.0,
+      "efficiency": 0.6555,
+      "quality": 0.2105,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 19,
+        "prs_reviewed": 0,
+        "review_comments": 0,
+        "avg_cycle_hours": 124.1,
+        "merge_rate": 0.2857,
+        "active_weeks": 1
+      }
+    },
+    {
+      "rank": 125,
+      "login": "mircoboettcher",
+      "avatar_url": "https://github.com/mircoboettcher.png",
+      "impact_score": 11.0,
+      "delivery": 0.0001,
+      "leverage": 0.0052,
+      "efficiency": 0.4256,
+      "quality": 0.4474,
+      "consistency": 0.0,
+      "raw": {
+        "merged_prs": 2,
+        "pr_size": 27,
+        "prs_reviewed": 1,
+        "review_comments": 3,
+        "avg_cycle_hours": 206.6,
+        "merge_rate": 0.5,
+        "active_weeks": 1
+      }
+    }
+  ]
+}
